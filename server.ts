@@ -11,13 +11,14 @@ const __dirname = path.dirname(__filename);
 const PORT = 3000;
 const isProd = process.env.NODE_ENV === 'production';
 
-function getAI(): GoogleGenAI {
+function getAI(apiVersion?: string): GoogleGenAI {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
     throw new Error('GEMINI_API_KEY is not configured. Please check Settings > Secrets.');
   }
   return new GoogleGenAI({
     apiKey,
+    ...(apiVersion ? { apiVersion } : {}),
     httpOptions: {
       headers: {
         'User-Agent': 'aistudio-build',
@@ -463,7 +464,7 @@ Provide natural Telugu and simple English for all descriptive fields.`,
         return;
       }
 
-      const ai = getAI();
+      const ai = getAI('v1beta');
       const clippedText = text.trim().slice(0, 1200);
       const stylePrompt =
         lang === 'te'
@@ -523,7 +524,7 @@ Provide natural Telugu and simple English for all descriptive fields.`,
         return;
       }
 
-      const ai = getAI();
+      const ai = getAI('v1beta');
       const langHint =
         langMode === 'te'
           ? 'The speaker is speaking Telugu about Indian farming. Transcribe accurately in Telugu script.'
