@@ -1,0 +1,11 @@
+{
+  "name": "Remix KISAN-AGRO-AI (కిసాన్-ఆగ్రో-AI)",
+  "description": "Mobile-first Telugu and English smart agriculture companion for Indian farmers with voice AI advice, leaf disease diagnosis, soil crop suitability, profit ledger rotation planning, and Agri-Reels audio tutorials.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
