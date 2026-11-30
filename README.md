@@ -1,6 +1,6 @@
 # 🌾 KISAN-AGRO-AI (కిసాన్-ఆగ్రో-AI)
 
-**An accessible, voice-first, multilingual AI agricultural companion designed for rural Indian farmers — built by Team AGRO-MINDS using Google AI Studio & the Gemini API.**
+**An accessible, voice-first, multilingual AI agricultural companion designed for rural Indian farmers — built by Team AGRO-MINDS with help of Google AI Studio & the Gemini API.**
 
 ---
 
